@@ -6,13 +6,19 @@ For developers experimenting with content workflows.
 
 ## How it works
 
-```text
-Research sources → AI drafts → preview or scheduled posting
+```mermaid
+flowchart TD
+    A[Reddit, Hacker News, arXiv] --> B[Topic research]
+    B --> C[OpenAI draft and hashtags]
+    C --> D{Delivery mode}
+    D -->|Preview or fallback| E[Review or CSV export]
+    D -->|Configured schedule| F[LinkedIn posting]
+    F --> G[Logging and analytics]
 ```
 
 > Review drafts and platform permissions before enabling posting.
 
-An intelligent agent that automatically researches trending AI/ML topics and creates engaging LinkedIn posts with optimized hashtags. Posts 5 times daily at scheduled intervals.
+An intelligent agent that automatically researches trending AI/ML topics and creates engaging LinkedIn posts with suggested hashtags. Scheduled posting is configurable.
 
 ## Features
 
@@ -27,8 +33,8 @@ An intelligent agent that automatically researches trending AI/ML topics and cre
 
 1. **Clone and Install**
    ```bash
-   git clone <your-repo>
-   cd linkedin-agent
+   git clone https://github.com/bivasb/content-generator.git
+   cd content-generator
    npm install
    ```
 
@@ -43,10 +49,11 @@ An intelligent agent that automatically researches trending AI/ML topics and cre
    - LinkedIn Access Token (for posting)
    - LinkedIn Person URN (your profile ID)
 
-4. **Start the Agent**
+4. **Start with a preview**
    ```bash
-   npm start
+   node src/index.js preview 3
    ```
+   Enable scheduled posting only after reviewing drafts and setting up your own authorized credentials.
 
 ## Configuration
 
