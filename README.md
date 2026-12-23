@@ -1,4 +1,16 @@
-# LinkedIn AI Agent 🤖
+# AI Content Research Agent
+
+**Explore a pipeline for researching AI topics and drafting LinkedIn posts.**
+
+For developers experimenting with content workflows.
+
+## How it works
+
+```text
+Research sources → AI drafts → preview or scheduled posting
+```
+
+> Review drafts and platform permissions before enabling posting.
 
 An intelligent agent that automatically researches trending AI/ML topics and creates engaging LinkedIn posts with optimized hashtags. Posts 5 times daily at scheduled intervals.
 
@@ -265,3 +277,7 @@ For issues and feature requests, please check the logs first, then create an iss
 ---
 
 **⚠️ Disclaimer**: This tool is for educational and personal use. Ensure compliance with LinkedIn's terms of service and posting guidelines. Use responsibly and maintain authentic, valuable content.
+
+---
+
+Explore more AI and engineering projects on [Bibhash Biswas's GitHub profile](https://github.com/bivasb).
